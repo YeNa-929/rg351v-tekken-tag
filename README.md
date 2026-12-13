@@ -2,7 +2,7 @@
 
 **[실기 작동 확인 버전 설치 및 조작법](native/)**
 
-RG351V(RK3326)에서 사용자가 실행을 확인한 NS12-E2M용 Ports 구성입니다. 게임 종료는 **Select + Start를 두 번** 누르세요. 게임 ROM과 외부 엔진, EGL 라이브러리는 별도로 준비해야 합니다.
+RG351V(RK3326)에서 사용자가 실행을 확인한 NS12-E2M용 Ports 구성입니다. [올 캐릭터 세이브](native/ttt/ns12-native/rg351v-native/saves/tektagtuc1.eeprom)도 포함했습니다. 게임 종료는 **Select + Start를 두 번** 누르세요. 게임 ROM과 외부 엔진, EGL 라이브러리는 별도로 준비해야 합니다.
 
 ## 이전 MAME 빌드 실험
 
@@ -45,4 +45,5 @@ retroarch -v -L /storage/ttt/namcos12_libretro.so /storage/ttt/tektagt.zip
 - [ROCKNIX RG351V 문서](https://rocknix.org/devices/anbernic/rg351pmv/)
 - [ROCKNIX MAME 패키지](https://github.com/ROCKNIX/distribution/tree/19d2594377f2a5bc529918278f33d40edf2c2c62/projects/ROCKNIX/packages/emulators/libretro/mame-lr)
 - [빌드에 사용하는 libretro MAME 드라이버와 ROM 정의](https://github.com/libretro/mame/blob/5f5a07748ce5c239c4118463ce8e6473743d4859/src/mame/namco/namcos12.cpp)
+
 

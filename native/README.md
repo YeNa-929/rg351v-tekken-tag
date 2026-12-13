@@ -22,6 +22,13 @@ mkdir -p /storage/ttt/ns12-native/mali-test-v2 /storage/roms/ports
 
 일반 MAME ROM의 파일명만 바꾸면 내부 파일 구성이 다를 수 있습니다. 엔진 관련 참고 자료는 [무적풍화륜 가이드](https://cafe.naver.com/moopung/361621)에서 확인하세요.
 
+## 올 캐릭터 세이브
+
+[tektagtuc1.eeprom](ttt/ns12-native/rg351v-native/saves/tektagtuc1.eeprom)은 사용자가 올 캐릭터 세이브로 제공한 실기 백업의 활성 파일입니다. 아래 폴더 복사 과정에 포함됩니다.
+
+- 기존 진행 상황을 유지하려면 복사할 때 같은 이름의 EEPROM 파일을 건너뛰세요.
+- 세이브만 적용하려면 게임을 종료하고 기존 파일을 PC에 백업한 후 기기의 `/storage/ttt/ns12-native/rg351v-native/saves/tektagtuc1.eeprom`을 위 파일로 교체하세요. 다시 실행해 캐릭터 선택 화면에서 확인하세요.
+
 ## 기기로 복사하고 실행하기
 
 1. SFTP로 기기에 접속합니다. PC에서 압축을 푼 **native 안의 ttt와 roms 폴더**를 기기 **/storage/** 안으로 복사하고 기존 폴더와 병합합니다. 기존 설정을 유지하려면 같은 이름의 cfg 파일은 덮어쓰지 마세요.
@@ -42,7 +49,7 @@ fi
 - **종료**는 Select와 Start를 같이 누른 후 두 버튼을 모두 떼고, 첫 입력부터 **2초 안에** 다시 함께 누릅니다.
 - 방향키는 HAT 0을 사용합니다. [기기 버튼 설정](ttt/ns12-native/rg351v-native/1209_3100.cfg)의 입력 번호는 Select 7, Start 6, A 5, B 0, X 2, Y 3, L 4, R 1입니다. 게임 내 버튼 순서는 [게임 설정](ttt/ns12-native/rg351v-native/saves/tektagtuc1.cfg)의 bmap0~5에 저장됩니다.
 - 화면 상단을 자르는 값은 `rg351v-native/topcrop-pixels`에 들어 있습니다. 기본 16이고 0으로 저장하면 보정이 꺼집니다. 허용 범위는 0~96이며 게임을 다시 실행해야 반영됩니다.
-- 프레임 스킵은 0입니다. 저장 데이터와 로그는 공개본에서 제외했습니다.
+- 프레임 스킵은 0입니다. 실행 로그와 이전 .bak 파일은 제외했습니다.
 
 ## 실행되지 않을 때
 
@@ -60,3 +67,4 @@ journalctl -u rg351v-tekken-native -n 30
 systemctl stop rg351v-tekken-native.service
 systemctl start sway.service essway.service
 ~~~
+
