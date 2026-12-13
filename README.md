@@ -1,8 +1,24 @@
 # RG351V 철권 태그 토너먼트 · ROCKNIX
 
+## [RG351V 완성본 다운로드 · ROM 제외](https://github.com/YeNa-929/rg351v-tekken-tag/raw/refs/heads/main/tekken-tag-native-no-rom.tar.gz)
+
+실기에서 작동을 확인한 원본 백업에서 게임 ROM 한 개만 제외했습니다. NS12-E2M 엔진, EGL 라이브러리, 올 캐릭터 세이브, 키 설정과 원본 로그 및 백업 파일이 포함됩니다. [E2M 프로젝트](https://github.com/AugenKOR/e2m-releases)
+
+1. 게임을 종료하고 기존 설치가 있으면 설정과 세이브를 먼저 백업하세요. 압축을 풀면 같은 경로의 파일이 덮어써집니다.
+2. 다운로드한 파일을 SFTP로 기기의 `/storage/`에 복사하고 기기 SSH에서 아래 명령을 실행하세요. 실행 권한과 심볼릭 링크가 유지됩니다.
+
+~~~sh
+tar -xzf /storage/tekken-tag-native-no-rom.tar.gz -C /storage
+~~~
+
+3. 호환되는 **tektagtuc1.zip**을 압축 그대로 `/storage/ttt/ns12-native/tektagtuc1.zip`에 넣으세요.
+4. 게임 목록을 갱신하고 **Ports → Tekken Tag Tournament (Native)** 를 실행하세요. 종료하려면 **Select + Start**를 함께 누르고 둘 다 뗀 뒤 2초 안에 한 번 더 누르세요.
+
+위 압축본을 설치했다면 아래 개별 파일 설치 과정은 건너뛰세요.
+
 **[실기 작동 확인 버전 설치 및 조작법](native/)**
 
-RG351V(RK3326)에서 사용자가 실행을 확인한 NS12-E2M용 Ports 구성입니다. [올 캐릭터 세이브](native/ttt/ns12-native/rg351v-native/saves/tektagtuc1.eeprom)도 포함했습니다. 게임 종료는 **Select + Start를 두 번** 누르세요. 게임 ROM과 외부 엔진, EGL 라이브러리는 별도로 준비해야 합니다.
+RG351V(RK3326)에서 사용자가 실행을 확인한 NS12-E2M용 Ports 구성입니다. [올 캐릭터 세이브](native/ttt/ns12-native/rg351v-native/saves/tektagtuc1.eeprom)도 포함했습니다. 게임 종료는 **Select + Start를 두 번** 누르세요. 아래 압축본에는 엔진과 EGL 라이브러리가 포함됩니다.
 
 ## 이전 MAME 빌드 실험
 
